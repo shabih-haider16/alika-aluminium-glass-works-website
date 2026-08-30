@@ -2,7 +2,7 @@ import type { Metadata } from "next";
 import "./globals.css";
 
 export const metadata: Metadata = {
-  title: "Alica Aluminium and Glass Works",
+  title: "Alika Aluminium and Glass Works",
   description:
     "Premium aluminium windows, glass partitions, doors, facades, and installation services for residential and commercial projects.",
   icons: {

@@ -15,7 +15,7 @@ const images = [
     prompt: 'modern architectural luxury building facade with sleek dark aluminium frame glass curtain wall structure, blue sky reflection, clean contemporary architecture photography, photorealistic 8k'
   },
   {
-    filename: 'service-windows.jpg',
+    filename: 'windows.jpg',
     width: 900,
     height: 600,
     seed: 202,
@@ -29,14 +29,14 @@ const images = [
     prompt: 'contemporary corporate office interior with sleek black aluminium framed clear glass partition walls, modern boardroom interior design'
   },
   {
-    filename: 'service-doors.jpg',
+    filename: 'shopfronts.jpg',
     width: 900,
     height: 600,
     seed: 404,
     prompt: 'modern luxury aluminium framed double glass entry pivot doors for contemporary building entrance, architectural glass storefront'
   },
   {
-    filename: 'service-curtain-walls.jpg',
+    filename: 'curtain-walls.jpg',
     width: 900,
     height: 600,
     seed: 505,

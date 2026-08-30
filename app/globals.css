@@ -129,7 +129,10 @@ a.pre-item:hover {
   border-radius: 50%;
   background: rgba(255, 255, 255, 0.08);
   color: #c9d8e7;
-  transition: background 0.2s ease, color 0.2s ease, transform 0.2s ease;
+  transition:
+    background 0.2s ease,
+    color 0.2s ease,
+    transform 0.2s ease;
 }
 
 .pre-social-link:hover {
@@ -177,7 +180,9 @@ a.pre-item:hover {
   gap: 12px;
   text-decoration: none;
   flex-shrink: 0;
-  transition: opacity 0.2s ease, transform 0.2s ease;
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
 }
 
 .brand:hover {
@@ -270,7 +275,10 @@ a.pre-item:hover {
   border-radius: 12px;
   cursor: pointer;
   padding: 10px;
-  transition: background 0.2s ease, border-color 0.2s ease, transform 0.15s ease;
+  transition:
+    background 0.2s ease,
+    border-color 0.2s ease,
+    transform 0.15s ease;
 }
 
 .hamburger-btn:hover {
@@ -287,7 +295,9 @@ a.pre-item:hover {
   height: 2px;
   background: var(--primary);
   border-radius: 2px;
-  transition: transform 0.25s ease, opacity 0.25s ease;
+  transition:
+    transform 0.25s ease,
+    opacity 0.25s ease;
 }
 
 .hamburger-btn.active .hamburger-line:nth-child(1) {
@@ -312,7 +322,10 @@ a.pre-item:hover {
   backdrop-filter: blur(20px);
   -webkit-backdrop-filter: blur(20px);
   border-top: 1px solid var(--border);
-  transition: max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1), opacity 0.25s ease, padding 0.35s ease;
+  transition:
+    max-height 0.35s cubic-bezier(0.4, 0, 0.2, 1),
+    opacity 0.25s ease,
+    padding 0.35s ease;
   opacity: 0;
   box-shadow: 0 16px 32px rgba(15, 35, 51, 0.12);
 }
@@ -337,7 +350,9 @@ a.pre-item:hover {
   font-weight: 700;
   color: var(--primary);
   border-radius: 12px;
-  transition: background 0.2s ease, transform 0.2s ease;
+  transition:
+    background 0.2s ease,
+    transform 0.2s ease;
 }
 
 .mobile-nav-links a:hover,
@@ -348,7 +363,11 @@ a.pre-item:hover {
 .mobile-nav-links .mobile-cta {
   margin-top: 10px;
   text-align: center;
-  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-soft) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-soft) 100%
+  );
   color: white;
   padding: 14px 20px;
   border-radius: 999px;
@@ -367,12 +386,18 @@ a.pre-item:hover {
   justify-content: center;
   border-radius: 999px;
   font-weight: 700;
-  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    transform 0.2s ease,
+    box-shadow 0.2s ease;
 }
 
 .nav-cta,
 .primary-btn {
-  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-soft) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-soft) 100%
+  );
   color: white;
   box-shadow: var(--shadow-soft);
 }
@@ -416,7 +441,7 @@ a.pre-item:hover {
 }
 
 .hero-copy {
-  padding: 30px 0;
+  padding: 5px 0;
 }
 
 .eyebrow,
@@ -441,19 +466,19 @@ a.pre-item:hover {
   font-size: clamp(2.7rem, 5vw, 5rem);
   line-height: 1.05;
   letter-spacing: -0.06em;
-  margin-top: 18px;
+  margin-top: 10px;
   max-width: 670px;
 }
 
 .hero-copy p {
   max-width: 620px;
-  margin-top: 20px;
+  margin-top: 10px;
   color: var(--muted);
   font-size: 1.08rem;
 }
 
 .hero-actions {
-  margin-top: 28px;
+  margin-top: 15px;
   display: flex;
   align-items: center;
   gap: 16px;
@@ -464,7 +489,7 @@ a.pre-item:hover {
   list-style: none;
   display: flex;
   gap: 30px;
-  margin-top: 32px;
+  margin-top: 30px;
   flex-wrap: wrap;
 }
 
@@ -497,7 +522,11 @@ a.pre-item:hover {
   min-height: 500px;
   padding: 18px;
   border-radius: 30px;
-  background: linear-gradient(135deg, rgba(255,255,255,0.75), rgba(208,225,240,0.7));
+  background: linear-gradient(
+    135deg,
+    rgba(255, 255, 255, 0.75),
+    rgba(208, 225, 240, 0.7)
+  );
   border: 1px solid rgba(22, 58, 89, 0.06);
   box-shadow: var(--shadow);
 }
@@ -517,60 +546,18 @@ a.pre-item:hover {
 
 .glass-scene {
   position: relative;
-  display: grid;
-  grid-template-columns: repeat(3, 1fr);
-  gap: 18px;
   height: 420px;
-  padding: 18px;
   border-radius: 24px;
-  background: linear-gradient(180deg, rgba(255,255,255,0.8), rgba(184,208,229,0.5));
+  overflow: hidden;
 }
 
-.building-window {
-  position: relative;
-  border-radius: 18px;
-  background: linear-gradient(180deg, rgba(255,255,255,0.82), rgba(214,232,245,0.9));
-  border: 10px solid rgba(64, 90, 118, 0.7);
-  box-shadow: inset 0 0 0 2px rgba(255,255,255,0.7);
-}
-
-.building-window::before,
-.building-window::after {
-  content: "";
-  position: absolute;
-  inset: 0;
-  background: repeating-linear-gradient(
-    to right,
-    rgba(84, 117, 155, 0.4) 0,
-    rgba(84, 117, 155, 0.4) 2px,
-    transparent 2px,
-    transparent 29px
-  );
-}
-
-.building-window::after {
-  background: repeating-linear-gradient(
-    to bottom,
-    rgba(84, 117, 155, 0.4) 0,
-    rgba(84, 117, 155, 0.4) 2px,
-    transparent 2px,
-    transparent 29px
-  );
-}
-
-.building-a {
-  margin-top: 30px;
-  height: 260px;
-}
-
-.building-b {
-  margin-top: 12px;
-  height: 290px;
-}
-
-.building-c {
-  margin-top: 48px;
-  height: 238px;
+.hero-main-photo {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center;
+  border-radius: 24px;
+  display: block;
 }
 
 .floating-card {
@@ -680,7 +667,7 @@ a.pre-item:hover {
 }
 
 .alt-bg {
-  background: rgba(255,255,255,0.55);
+  background: rgba(255, 255, 255, 0.55);
 }
 
 .about-grid {
@@ -752,70 +739,213 @@ a.pre-item:hover {
 .services-grid {
   display: grid;
   grid-template-columns: repeat(3, minmax(0, 1fr));
-  gap: 22px;
+  gap: 20px;
 }
 
 .service-card {
   overflow: hidden;
   background: var(--panel);
-  border: 1px solid var(--border);
+  border: 1.5px solid var(--border);
   border-radius: 22px;
   box-shadow: var(--shadow-soft);
+  cursor: pointer;
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  will-change: transform, opacity, box-shadow;
+  transition:
+    transform 0.22s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    box-shadow 0.22s ease,
+    opacity 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.service-card:hover {
+  transform: translateY(-6px) scale(1.04);
+  box-shadow: 0 24px 56px rgba(15, 35, 51, 0.2);
+  border-color: rgba(22, 58, 89, 0.3);
+  z-index: 2;
+}
+
+/* Dim sibling cards when one is hovered */
+.services-grid:has(.service-card:hover) .service-card:not(:hover) {
+  opacity: 0.65;
+  transform: scale(0.97);
 }
 
 .service-media {
-  height: 220px;
+  height: 200px;
+  flex-shrink: 0;
   background-size: cover;
   background-position: center;
   border-bottom: 1px solid var(--border);
+  position: relative;
+  overflow: hidden;
+  will-change: transform;
+  transition: transform 0.28s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+/* Zoom image on hover */
+.service-card:hover .service-media {
+  transform: scale(1.06);
+}
+
+.service-media::after {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(
+    to bottom,
+    transparent 35%,
+    rgba(10, 25, 40, 0.52) 100%
+  );
+  opacity: 0;
+  will-change: opacity;
+  transition: opacity 0.22s ease;
+}
+
+.service-card:hover .service-media::after {
+  opacity: 1;
 }
 
 .service-content {
-  padding: 22px 20px 24px;
+  padding: 20px 18px 22px;
+  flex: 1;
 }
 
 .service-icon {
-  width: 54px;
-  height: 54px;
+  width: 50px;
+  height: 50px;
   display: grid;
   place-items: center;
-  border-radius: 16px;
-  background: linear-gradient(135deg, rgba(22, 58, 89, 0.1), rgba(22, 58, 89, 0.04));
+  border-radius: 14px;
+  background: linear-gradient(
+    135deg,
+    rgba(22, 58, 89, 0.1),
+    rgba(22, 58, 89, 0.04)
+  );
   color: var(--primary);
-  font-size: 1.4rem;
-  margin-bottom: 16px;
+  font-size: 1.35rem;
+  margin-bottom: 14px;
+  will-change: transform;
+  transition:
+    transform 0.3s cubic-bezier(0.34, 1.56, 0.64, 1),
+    background 0.22s ease;
+}
+
+.service-card:hover .service-icon {
+  transform: scale(1.15) rotate(-4deg);
+  background: linear-gradient(
+    135deg,
+    rgba(22, 58, 89, 0.16),
+    rgba(22, 58, 89, 0.07)
+  );
 }
 
 .service-card h3 {
-  margin-bottom: 10px;
-  font-size: 1.28rem;
+  margin-bottom: 8px;
+  font-size: 1.22rem;
+  transition: color 0.18s ease;
+}
+
+.service-card:hover h3 {
+  color: var(--primary);
 }
 
 .service-card p {
   color: var(--muted);
+  font-size: 0.95rem;
+  will-change: opacity, transform;
+  opacity: 1;
+  transform: translateY(0);
+  transition:
+    opacity 0.2s ease 0.05s,
+    transform 0.2s ease 0.05s;
+  overflow: hidden;
+}
+
+.service-card:hover p {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* Animated bottom accent line */
+.service-card::after {
+  content: "";
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  right: 0;
+  height: 3px;
+  background: linear-gradient(
+    90deg,
+    var(--primary) 0%,
+    var(--primary-soft) 100%
+  );
+  will-change: transform;
+  transform: scaleX(0);
+  transform-origin: left;
+  transition: transform 0.22s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+  border-radius: 0 0 22px 22px;
+}
+
+.service-card:hover::after {
+  transform: scaleX(1);
 }
 
 .project-grid {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
+  display: flex;
   gap: 22px;
+  align-items: stretch;
 }
 
 .project-card {
+  flex: 1 1 0;
+  min-width: 0;
   overflow: hidden;
   background: var(--panel);
   border: 1px solid var(--border);
   border-radius: 22px;
   box-shadow: var(--shadow-soft);
+  position: relative;
+  cursor: pointer;
+  transition:
+    flex 0.28s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    transform 0.22s cubic-bezier(0.25, 0.46, 0.45, 0.94),
+    box-shadow 0.22s ease,
+    opacity 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.project-card:hover {
+  flex: 0 0 46%;
+  transform: translateY(-4px);
+  box-shadow: 0 18px 42px rgba(15, 35, 51, 0.18);
+  border-color: rgba(22, 58, 89, 0.3);
+  z-index: 2;
+}
+
+.project-grid:has(.project-card:hover) .project-card:not(:hover) {
+  flex: 0 0 calc((46% - 44px) / 3);
+  opacity: 0.72;
+  transform: scale(0.985);
 }
 
 .project-visual {
   height: 230px;
   background-size: cover;
   background-position: center;
+  transition: transform 0.28s cubic-bezier(0.25, 0.46, 0.45, 0.94);
+}
+
+.project-card:hover .project-visual {
+  transform: scale(1.06);
 }
 
 .project-copy {
+  display: flex;
+  flex-direction: column;
+  flex: 1;
   padding: 20px 18px 22px;
 }
 
@@ -829,11 +959,62 @@ a.pre-item:hover {
 .project-copy h3 {
   margin-top: 8px;
   font-size: 1.2rem;
+  transition: color 0.18s ease;
+}
+
+.project-card:hover .project-copy h3 {
+  color: var(--primary);
 }
 
 .project-copy p {
   margin-top: 9px;
   color: var(--muted);
+  transition:
+    opacity 0.2s ease,
+    transform 0.2s ease;
+}
+
+.project-card:hover .project-copy p {
+  opacity: 1;
+}
+
+.project-extra {
+  max-height: 0;
+  opacity: 0;
+  overflow: hidden;
+  margin-top: 0;
+  padding-top: 0;
+  border-top: 1px solid transparent;
+  transition:
+    max-height 0.25s ease,
+    opacity 0.22s ease,
+    margin-top 0.22s ease,
+    padding-top 0.22s ease,
+    border-color 0.22s ease;
+}
+
+.project-card:hover .project-extra {
+  max-height: 72px;
+  opacity: 1;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top-color: var(--border);
+}
+
+.project-extra-label {
+  display: block;
+  font-size: 0.68rem;
+  letter-spacing: 0.12em;
+  text-transform: uppercase;
+  color: var(--muted);
+}
+
+.project-extra strong {
+  display: block;
+  margin-top: 6px;
+  color: var(--primary);
+  font-size: 0.86rem;
+  line-height: 1.5;
 }
 
 .process-grid {
@@ -880,7 +1061,11 @@ a.pre-item:hover {
   display: grid;
   grid-template-columns: 0.92fr 1.08fr;
   gap: 28px;
-  background: linear-gradient(135deg, var(--primary) 0%, var(--primary-soft) 100%);
+  background: linear-gradient(
+    135deg,
+    var(--primary) 0%,
+    var(--primary-soft) 100%
+  );
   color: white;
   border-radius: 28px;
   padding: 36px 34px;
@@ -894,7 +1079,7 @@ a.pre-item:hover {
 }
 
 .contact-content p {
-  color: rgba(255,255,255,0.82);
+  color: rgba(255, 255, 255, 0.82);
   margin-top: 18px;
 }
 
@@ -907,7 +1092,7 @@ a.pre-item:hover {
 
 .contact-details p {
   margin: 0;
-  color: rgba(255,255,255,0.9);
+  color: rgba(255, 255, 255, 0.9);
   font-weight: 600;
 }
 
@@ -923,11 +1108,11 @@ a.pre-item:hover {
 }
 
 .contact-form {
-  background: rgba(255,255,255,0.07);
-  border: 1px solid rgba(255,255,255,0.14);
+  background: rgba(255, 255, 255, 0.07);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 22px;
   padding: 24px;
-  box-shadow: inset 0 1px 0 rgba(255,255,255,0.12);
+  box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.12);
 }
 
 .field-row {
@@ -936,7 +1121,7 @@ a.pre-item:hover {
 
 .field-row label {
   display: block;
-  color: rgba(255,255,255,0.92);
+  color: rgba(255, 255, 255, 0.92);
   font-weight: 600;
 }
 
@@ -945,14 +1130,30 @@ a.pre-item:hover {
 .field-row textarea {
   width: 100%;
   margin-top: 8px;
-  border: 1px solid rgba(255,255,255,0.14);
+  border: 1px solid rgba(255, 255, 255, 0.14);
   border-radius: 12px;
   min-height: 52px;
   padding: 12px 14px;
-  background: rgba(255,255,255,0.07);
-  color: white;
+  background: rgba(255, 255, 255, 0.92);
+  color: var(--primary);
   outline: none;
-  transition: border-color 0.2s ease, box-shadow 0.2s ease;
+  transition:
+    border-color 0.2s ease,
+    box-shadow 0.2s ease;
+}
+
+.field-row select {
+  appearance: none;
+  background-image:
+    linear-gradient(45deg, transparent 50%, var(--primary) 50%),
+    linear-gradient(135deg, var(--primary) 50%, transparent 50%);
+  background-position:
+    calc(100% - 18px) calc(50% - 3px),
+    calc(100% - 12px) calc(50% - 3px);
+  background-size:
+    6px 6px,
+    6px 6px;
+  background-repeat: no-repeat;
 }
 
 .field-row textarea {
@@ -962,19 +1163,56 @@ a.pre-item:hover {
 
 .field-row input::placeholder,
 .field-row textarea::placeholder {
-  color: rgba(255,255,255,0.7);
+  color: rgba(22, 58, 89, 0.62);
+}
+
+.field-row select option {
+  color: var(--primary);
+  background: white;
 }
 
 .field-row input:focus,
 .field-row select:focus,
 .field-row textarea:focus {
-  border-color: rgba(255,255,255,0.42);
-  box-shadow: 0 0 0 3px rgba(255,255,255,0.08);
+  border-color: rgba(255, 255, 255, 0.42);
+  box-shadow: 0 0 0 3px rgba(255, 255, 255, 0.08);
+}
+
+.contact-form-actions {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+  margin-top: 4px;
 }
 
 .submit-btn {
   width: 100%;
-  margin-top: 4px;
+}
+
+.submit-btn.success-btn {
+  background: linear-gradient(135deg, #1d9c6a 0%, #1d7a4d 100%);
+  box-shadow: 0 12px 26px rgba(29, 156, 106, 0.28);
+}
+
+.whatsapp-btn {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 100%;
+  border-radius: 999px;
+  padding: 14px 24px;
+  background: rgba(37, 211, 102, 0.12);
+  color: #ffffff;
+  border: 1px solid rgba(37, 211, 102, 0.28);
+  font-weight: 700;
+  transition:
+    transform 0.2s ease,
+    background 0.2s ease;
+}
+
+.whatsapp-btn:hover {
+  background: rgba(37, 211, 102, 0.18);
+  transform: translateY(-1px);
 }
 
 .success-message {
@@ -985,7 +1223,7 @@ a.pre-item:hover {
 
 .footer {
   border-top: 1px solid var(--border);
-  background: rgba(255,255,255,0.6);
+  background: rgba(255, 255, 255, 0.6);
 }
 
 .footer-inner {
@@ -1037,7 +1275,6 @@ a.pre-item:hover {
   .hero-inner,
   .about-grid,
   .contact-layout,
-  .services-grid,
   .project-grid,
   .process-grid {
     grid-template-columns: 1fr 1fr;
@@ -1048,11 +1285,39 @@ a.pre-item:hover {
   .contact-layout {
     grid-template-columns: 1fr;
   }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    min-height: unset;
+  }
+
+  .project-grid {
+    display: grid;
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid:has(.service-card:hover) .service-card:not(:hover) {
+    opacity: 1;
+    transform: none;
+  }
+
+  .project-grid:has(.project-card:hover) .project-card:not(:hover) {
+    opacity: 1;
+    transform: none;
+  }
+
+  .service-card:hover {
+    transform: none;
+  }
+
+  .project-card:hover {
+    transform: none;
+  }
 }
 
 @media (max-width: 680px) {
   .hero {
-    padding-top: 52px;
+    padding-top: 42px;
   }
 
   .brand-logo {
@@ -1069,10 +1334,19 @@ a.pre-item:hover {
     letter-spacing: 0.08em;
   }
 
-  .services-grid,
   .project-grid,
   .process-grid,
   .feature-list {
+    grid-template-columns: 1fr;
+  }
+
+  .services-grid {
+    grid-template-columns: 1fr;
+    min-height: unset;
+  }
+
+  .project-grid {
+    display: grid;
     grid-template-columns: 1fr;
   }
 
